@@ -1,3 +1,15 @@
+#VS project files
+*.vcxproj
+*.vcxproj.*
+
+
+# Log files
+*.log
+
+
+# Build Directory
+x64/
+
 # Prerequisites
 *.d
 
