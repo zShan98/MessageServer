@@ -7,13 +7,6 @@ class Session {
 
 public:
 
-    Session() {
-        isConnected = false;
-    }   
-
-    Session(User user) {
-        this->user = user;
-    }
-
-
+    Session();
+    Session(User user);
 };

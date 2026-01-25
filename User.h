@@ -9,14 +9,5 @@ class User {
 
 public:
 
-
-    User(std::string phoneNum = "", std::string name = "", std::string desc = "") {
-        this->phoneNum = phoneNum;
-        this->name = name;
-        this->desc = desc;
-    }
-
-
+    User(std::string phoneNum = "", std::string name = "", std::string desc = "");
 };
-    
-int User::totalUsers = 0;
